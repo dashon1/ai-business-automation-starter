@@ -1,0 +1,15 @@
+node_modules/
+.next/
+.prisma/
+*.db
+*.db-journal
+.env
+.env.local
+.DS_Store
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.vercel
+dist/
+build/
+.cache/
